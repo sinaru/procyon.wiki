@@ -1,3 +1,3 @@
 Development
 
-[Getting Started](getting-started.md)
+[Getting Started](Getting-started)
