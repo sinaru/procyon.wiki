@@ -1,3 +1,1 @@
-**PROCYON**
-
-_MVC front-end framework_
+**Procyon** _MVC front-end framework_
